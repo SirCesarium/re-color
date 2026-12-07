@@ -133,8 +133,9 @@
 					{#each Array(6) as _, i (i)}
 						<span
 							class="text-[clamp(14px,4vw,20px)] leading-none font-bold text-pop [text-shadow:2px_2px_0_var(--btn-edge)]"
-							>{t('dropzone.dropIt')}</span
 						>
+							{t('dropzone.dropIt')}
+						</span>
 					{/each}
 				</span>
 			</span>

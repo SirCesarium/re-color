@@ -44,8 +44,10 @@
 		<Typography
 			as="span"
 			variant="body"
-			class="{onDismiss !== undefined ? 'flex-1' : ''} leading-none">{text}</Typography
+			class="{onDismiss !== undefined ? 'flex-1' : ''} leading-none"
 		>
+			{text}
+		</Typography>
 		{#if onDismiss}
 			<button
 				class="-mt-1 -mr-1 shrink-0 cursor-pointer border-0 bg-transparent px-1 py-0 font-[inherit] text-2xl leading-none text-pop"
