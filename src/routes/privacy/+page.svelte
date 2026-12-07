@@ -52,8 +52,10 @@
 			href="https://github.com/SirCesarium/re-color"
 			variant="accent"
 			target="_blank"
-			rel="noreferrer">{t('privacy.repo')}</Link
+			rel="noreferrer"
 		>
+			{t('privacy.repo')}
+		</Link>
 	</Typography>
 
 	<Link class="mt-2" href="/">{t('privacy.back')}</Link>

@@ -132,9 +132,9 @@
 		onclick={() => (open ? hide() : show())}
 		onkeydown={onTriggerKeydown}
 	>
-		<span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap"
-			>{selected?.label ?? ''}</span
-		>
+		<span class="min-w-0 overflow-hidden text-ellipsis whitespace-nowrap">
+			{selected?.label ?? ''}
+		</span>
 		<span
 			class="size-0 shrink-0 border-x-[5px] border-t-[6px] border-x-transparent transition-transform duration-150 {open
 				? 'rotate-180 border-t-text'

@@ -41,8 +41,10 @@
 					href="https://github.com/SirCesarium/re-color"
 					variant="muted"
 					target="_blank"
-					rel="noreferrer">{t('topbar.source')}</Link
+					rel="noreferrer"
 				>
+					{t('topbar.source')}
+				</Link>
 				<Link class="whitespace-nowrap" href="/privacy/">{t('topbar.privacy')}</Link>
 			</nav>
 		</div>

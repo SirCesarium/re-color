@@ -55,8 +55,10 @@
 				class="min-w-0 text-center text-base leading-[1.2] wrap-break-word transition-transform duration-120 ease-out group-active/seg:[text-shadow:1px_1px_0_var(--btn-shadow)] {value ===
 				option.value
 					? 'animate-[pop_220ms_ease-out]'
-					: ''}">{option.label}</span
+					: ''}"
 			>
+				{option.label}
+			</span>
 		</button>
 	{/each}
 </div>

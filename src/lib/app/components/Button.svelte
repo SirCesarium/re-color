@@ -80,12 +80,13 @@
 			{#if busy}
 				<span
 					class={cancelOnBusy ? 'group-hover/cancel:hidden group-focus-visible/cancel:hidden' : ''}
-					>{busyLabel ?? t('button.processing')}</span
 				>
+					{busyLabel ?? t('button.processing')}
+				</span>
 				{#if cancelOnBusy}
-					<span class="hidden group-hover/cancel:inline group-focus-visible/cancel:inline"
-						>{cancelLabel ?? t('button.cancel')}</span
-					>
+					<span class="hidden group-hover/cancel:inline group-focus-visible/cancel:inline">
+						{cancelLabel ?? t('button.cancel')}
+					</span>
 				{/if}
 			{:else}
 				{@render children()}

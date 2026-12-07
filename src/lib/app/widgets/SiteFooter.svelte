@@ -33,8 +33,10 @@
 				href="https://github.com/SirCesarium/re-color"
 				variant="muted"
 				target="_blank"
-				rel="noreferrer">{t('footer.source')}</Link
+				rel="noreferrer"
 			>
+				{t('footer.source')}
+			</Link>
 		</nav>
 	</div>
 </footer>
