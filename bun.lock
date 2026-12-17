@@ -11,7 +11,7 @@
       },
       "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@fontsource/silkscreen": "^5.3.0",
+        "@fontsource/silkscreen": "^5.3.1",
         "@sveltejs/adapter-static": "^4.0.1",
         "@sveltejs/kit": "^3.4.1",
         "@sveltejs/vite-plugin-svelte": "^7.3.1",
@@ -67,7 +67,7 @@
 
     "@exodus/bytes": ["@exodus/bytes@1.16.0", "", { "peerDependencies": { "@noble/hashes": "^1.8.0 || ^2.0.0" }, "optionalPeers": ["@noble/hashes"] }, "sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA=="],
 
-    "@fontsource/silkscreen": ["@fontsource/silkscreen@5.3.0", "", {}, "sha512-M1NQ3LQH0LFNvyFPd/piHEGMImPPtpLglNnLC6Vdcq9kL0jNIOtTQmksAWCc4enbDnw1OnIpZtjNEfRqYm/QmA=="],
+    "@fontsource/silkscreen": ["@fontsource/silkscreen@5.3.1", "", {}, "sha512-NsQhXTDd00V2kmK4QdQs5SQBg6zM2aUM67yp5V2fBAiE95yYO5yR7WMJj7rC/N5tyCesZdzJBzWvcQcgvxFGXw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
